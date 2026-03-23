@@ -1,0 +1,9 @@
+{
+	"_Type": "Action.Type.Message",
+	"ActionResult": {
+		"_Name": "PRFailureMessage"
+	},
+	"Message": "Failed to Create PR record - {#ActionResults:PR_ChangeSet/error}",
+	"Title": "Error",
+	"OKCaption": "OK"
+}

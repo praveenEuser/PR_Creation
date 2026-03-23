@@ -1,0 +1,19 @@
+{
+    "Service": "/FL_APP/Services/com_fnn_app.service",
+    "DefiningRequests": [{
+            "Name": "A_PurchaseRequisitionHeader",
+            "Query": "A_PurchaseRequisitionHeader"
+        },
+        {
+            "Name": "A_PurchaseRequisitionItem",
+            "Query": "A_PurchaseRequisitionItem"
+        }
+    ],
+    "_Type": "Action.Type.ODataService.Initialize",
+    "ShowActivityIndicator": true,
+    "ActivityIndicatorText": "Downloading...",
+    "ActionResult": {
+        "_Name": "init"
+    },
+    "OnFailure": "/FL_APP/Actions/com_fnn_app/Service/InitializeOfflineFailureMessage.action"
+}

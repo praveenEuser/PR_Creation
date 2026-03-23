@@ -1,0 +1,609 @@
+{
+	"DesignTimeTarget": {
+		"Service": "/FL_APP/Services/com_fnn_app.service",
+		"EntitySet": "A_PurchaseRequisitionItem",
+		"QueryOptions": ""
+	},
+	"ActionBar": {
+		"Items": [],
+		"Caption": "$(L,A_PurchaseRequisitionItemType_Detail)",
+		"_Type": "Control.Type.ActionBar"
+	},
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"ObjectHeader": {
+						"Tags": [],
+						"DetailImage": "",
+						"HeadlineText": "{RequisitionerName}",
+						"Subhead": "{PurchaseRequisition}",
+						"BodyText": "",
+						"Footnote": "{PurchasingDocument}",
+						"Description": "{PurchaseRequisitionItem}",
+						"StatusText": "{PurchasingDocumentItem}",
+						"StatusImage": "",
+						"SubstatusImage": "",
+						"SubstatusText": "{PurReqnReleaseStatus}"
+					},
+					"_Type": "Section.Type.ObjectHeader"
+				},
+				{
+					"KeyAndValues": [
+						{
+							"KeyName": "PurchaseRequisition",
+							"Value": "{PurchaseRequisition}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseRequisitionItem",
+							"Value": "{PurchaseRequisitionItem}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchasingDocument",
+							"Value": "{PurchasingDocument}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchasingDocumentItem",
+							"Value": "{PurchasingDocumentItem}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnReleaseStatus",
+							"Value": "{PurReqnReleaseStatus}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseRequisitionType",
+							"Value": "{PurchaseRequisitionType}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchasingDocumentSubtype",
+							"Value": "{PurchasingDocumentSubtype}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchasingDocumentItemCategory",
+							"Value": "{PurchasingDocumentItemCategory}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseRequisitionItemText",
+							"Value": "{PurchaseRequisitionItemText}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "AccountAssignmentCategory",
+							"Value": "{AccountAssignmentCategory}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "Material",
+							"Value": "{Material}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "MaterialGroup",
+							"Value": "{MaterialGroup}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchasingDocumentCategory",
+							"Value": "{PurchasingDocumentCategory}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "RequestedQuantity",
+							"Value": "{RequestedQuantity}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "BaseUnit",
+							"Value": "{BaseUnit}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseRequisitionPrice",
+							"Value": "{PurchaseRequisitionPrice}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnPriceQuantity",
+							"Value": "{PurReqnPriceQuantity}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "MaterialGoodsReceiptDuration",
+							"Value": "{MaterialGoodsReceiptDuration}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ReleaseCode",
+							"Value": "{ReleaseCode}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseRequisitionReleaseDate",
+							"Value": "{PurchaseRequisitionReleaseDate}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchasingOrganization",
+							"Value": "{PurchasingOrganization}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchasingGroup",
+							"Value": "{PurchasingGroup}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "Plant",
+							"Value": "{Plant}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "CompanyCode",
+							"Value": "{CompanyCode}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SourceOfSupplyIsAssigned",
+							"Value": "{SourceOfSupplyIsAssigned}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SupplyingPlant",
+							"Value": "{SupplyingPlant}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "OrderedQuantity",
+							"Value": "{OrderedQuantity}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "DeliveryDate",
+							"Value": "{DeliveryDate}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "CreationDate",
+							"Value": "{CreationDate}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ProcessingStatus",
+							"Value": "{ProcessingStatus}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ExternalApprovalStatus",
+							"Value": "{ExternalApprovalStatus}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchasingInfoRecord",
+							"Value": "{PurchasingInfoRecord}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "Supplier",
+							"Value": "{Supplier}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "IsDeleted",
+							"Value": "{IsDeleted}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "FixedSupplier",
+							"Value": "{FixedSupplier}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "RequisitionerName",
+							"Value": "{RequisitionerName}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "CreatedByUser",
+							"Value": "{CreatedByUser}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqCreationDate",
+							"Value": "{PurReqCreationDate}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "DeliveryAddressID",
+							"Value": "{DeliveryAddressID}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ManualDeliveryAddressID",
+							"Value": "{ManualDeliveryAddressID}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnItemCurrency",
+							"Value": "{PurReqnItemCurrency}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "MaterialPlannedDeliveryDurn",
+							"Value": "{MaterialPlannedDeliveryDurn}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "DelivDateCategory",
+							"Value": "{DelivDateCategory}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "MultipleAcctAssgmtDistribution",
+							"Value": "{MultipleAcctAssgmtDistribution}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "StorageLocation",
+							"Value": "{StorageLocation}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnSSPRequestor",
+							"Value": "{PurReqnSSPRequestor}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnSSPAuthor",
+							"Value": "{PurReqnSSPAuthor}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseContract",
+							"Value": "{PurchaseContract}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnSourceOfSupplyType",
+							"Value": "{PurReqnSourceOfSupplyType}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseContractItem",
+							"Value": "{PurchaseContractItem}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ConsumptionPosting",
+							"Value": "{ConsumptionPosting}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnOrigin",
+							"Value": "{PurReqnOrigin}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnSSPCatalog",
+							"Value": "{PurReqnSSPCatalog}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnSSPCatalogItem",
+							"Value": "{PurReqnSSPCatalogItem}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnSSPCrossCatalogItem",
+							"Value": "{PurReqnSSPCrossCatalogItem}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "IsPurReqnBlocked",
+							"Value": "{IsPurReqnBlocked}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ItemDeliveryAddressID",
+							"Value": "{ItemDeliveryAddressID}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "Language",
+							"Value": "{Language}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "IsClosed",
+							"Value": "{IsClosed}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ReleaseIsNotCompleted",
+							"Value": "{ReleaseIsNotCompleted}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ServicePerformer",
+							"Value": "{ServicePerformer}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ProductType",
+							"Value": "{ProductType}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseRequisitionStatus",
+							"Value": "{PurchaseRequisitionStatus}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ReleaseStrategy",
+							"Value": "{ReleaseStrategy}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PerformancePeriodStartDate",
+							"Value": "{PerformancePeriodStartDate}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PerformancePeriodEndDate",
+							"Value": "{PerformancePeriodEndDate}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseOrderPriceType",
+							"Value": "{PurchaseOrderPriceType}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SupplierMaterialNumber",
+							"Value": "{SupplierMaterialNumber}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "Batch",
+							"Value": "{Batch}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "MaterialRevisionLevel",
+							"Value": "{MaterialRevisionLevel}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "MinRemainingShelfLife",
+							"Value": "{MinRemainingShelfLife}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ItemNetAmount",
+							"Value": "{ItemNetAmount}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "GoodsReceiptIsExpected",
+							"Value": "{GoodsReceiptIsExpected}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "InvoiceIsExpected",
+							"Value": "{InvoiceIsExpected}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "GoodsReceiptIsNonValuated",
+							"Value": "{GoodsReceiptIsNonValuated}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "RequirementTracking",
+							"Value": "{RequirementTracking}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "MRPController",
+							"Value": "{MRPController}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "TaxCode",
+							"Value": "{TaxCode}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseRequisitionIsFixed",
+							"Value": "{PurchaseRequisitionIsFixed}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "AddressID",
+							"Value": "{AddressID}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "LastChangeDateTime",
+							"Value": "{LastChangeDateTime}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "Reservation",
+							"Value": "{Reservation}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ExpectedOverallLimitAmount",
+							"Value": "{ExpectedOverallLimitAmount}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "OverallLimitAmount",
+							"Value": "{OverallLimitAmount}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurContractForOverallLimit",
+							"Value": "{PurContractForOverallLimit}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnExternalReference",
+							"Value": "{PurReqnExternalReference}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnItemExternalReference",
+							"Value": "{PurReqnItemExternalReference}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnExternalSystemId",
+							"Value": "{PurReqnExternalSystemId}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnExternalSystemType",
+							"Value": "{PurReqnExternalSystemType}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnTypeExternalReference",
+							"Value": "{PurReqnTypeExternalReference}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnProcessingType",
+							"Value": "{PurReqnProcessingType}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnProcessingDateTime",
+							"Value": "{PurReqnProcessingDateTime}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ProcmtHubBackendBusSyst",
+							"Value": "{ProcmtHubBackendBusSyst}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SSPAuthorExternalBPIdnNumber",
+							"Value": "{SSPAuthorExternalBPIdnNumber}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SSPReqrUserId",
+							"Value": "{SSPReqrUserId}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "StockSegment",
+							"Value": "{StockSegment}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "RequirementSegment",
+							"Value": "{RequirementSegment}",
+							"_Type": "KeyValue.Type.Item"
+						}
+					],
+					"Layout": {
+						"NumberOfColumns": 2
+					},
+					"MaxItemCount": 1,
+					"_Name": "SectionKeyValue0",
+					"_Type": "Section.Type.KeyValue"
+				},
+				{
+					"Header": {
+						"Caption": "to_PurchaseReqnAcctAssgmt",
+						"_Type": "SectionCommon.Type.Header"
+					},
+					"ObjectCell": {
+						"AccessoryType": "DisclosureIndicator",
+						"Description": "{PurchaseRequisitionItem}",
+						"AvatarStack": {
+							"Avatars": [
+								{
+									"Image": ""
+								}
+							],
+							"ImageIsCircular": false
+						},
+						"Icons": [],
+						"StatusImage": "",
+						"Title": "{UnloadingPointName}",
+						"Footnote": "{PurchaseReqnAcctAssgmtNumber}",
+						"PreserveIconStackSpacing": false,
+						"StatusText": "{CostCenter}",
+						"Subhead": "{PurchaseRequisition}",
+						"SubstatusText": "{MasterFixedAsset}",
+						"OnPress": "/FL_APP/Actions/com_fnn_app/A_PurReqnAcctAssgmt/NavToA_PurReqnAcctAssgmt_Detail.action",
+						"_Type": "ObjectTable.Type.ObjectCell"
+					},
+					"EmptySection": {
+						"Caption": "No record found!"
+					},
+					"Target": {
+						"EntitySet": "{@odata.readLink}/to_PurchaseReqnAcctAssgmt",
+						"Service": "/FL_APP/Services/com_fnn_app.service"
+					},
+					"_Type": "Section.Type.ObjectTable"
+				},
+				{
+					"Header": {
+						"Caption": "to_PurchaseReqnItemText",
+						"_Type": "SectionCommon.Type.Header"
+					},
+					"ObjectCell": {
+						"AccessoryType": "DisclosureIndicator",
+						"Description": "{DocumentText}",
+						"AvatarStack": {
+							"Avatars": [
+								{
+									"Image": ""
+								}
+							],
+							"ImageIsCircular": false
+						},
+						"Icons": [],
+						"StatusImage": "",
+						"Title": "{PurchaseRequisition}",
+						"Footnote": "{TechnicalObjectType}",
+						"PreserveIconStackSpacing": false,
+						"StatusText": "{Language}",
+						"Subhead": "{PurchaseRequisitionItem}",
+						"SubstatusText": "{ArchObjectNumber}",
+						"OnPress": "/FL_APP/Actions/com_fnn_app/A_PurchaseReqnItemText/NavToA_PurchaseReqnItemText_Detail.action",
+						"_Type": "ObjectTable.Type.ObjectCell"
+					},
+					"EmptySection": {
+						"Caption": "No record found!"
+					},
+					"Target": {
+						"EntitySet": "{@odata.readLink}/to_PurchaseReqnItemText",
+						"Service": "/FL_APP/Services/com_fnn_app.service"
+					},
+					"_Type": "Section.Type.ObjectTable"
+				}
+			],
+			"DataSubscriptions": [
+				"A_PurReqnAcctAssgmt",
+				"A_PurchaseReqnItemText"
+			],
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "A_PurchaseRequisitionItem_Detail"
+}

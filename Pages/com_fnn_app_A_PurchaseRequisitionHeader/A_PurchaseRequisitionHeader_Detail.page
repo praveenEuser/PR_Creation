@@ -1,0 +1,112 @@
+{
+	"DesignTimeTarget": {
+		"Service": "/FL_APP/Services/com_fnn_app.service",
+		"EntitySet": "A_PurchaseRequisitionHeader",
+		"QueryOptions": ""
+	},
+	"ActionBar": {
+		"Items": [],
+		"Caption": "$(L,A_PurchaseRequisitionHeaderType_Detail)",
+		"_Type": "Control.Type.ActionBar"
+	},
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"ObjectHeader": {
+						"Tags": [],
+						"DetailImage": "",
+						"HeadlineText": "{PurchaseRequisition}",
+						"Subhead": "{PurchaseRequisitionType}",
+						"BodyText": "",
+						"Footnote": "{SourceDetermination}",
+						"Description": "{PurReqnDescription}",
+						"StatusText": "{PurReqnDoOnlyValidation}",
+						"StatusImage": "",
+						"SubstatusImage": "",
+						"SubstatusText": ""
+					},
+					"_Type": "Section.Type.ObjectHeader"
+				},
+				{
+					"KeyAndValues": [
+						{
+							"KeyName": "PurchaseRequisition",
+							"Value": "{PurchaseRequisition}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseRequisitionType",
+							"Value": "{PurchaseRequisitionType}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnDescription",
+							"Value": "{PurReqnDescription}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SourceDetermination",
+							"Value": "{SourceDetermination}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnDoOnlyValidation",
+							"Value": "{PurReqnDoOnlyValidation}",
+							"_Type": "KeyValue.Type.Item"
+						}
+					],
+					"Layout": {
+						"NumberOfColumns": 2
+					},
+					"MaxItemCount": 1,
+					"_Name": "SectionKeyValue0",
+					"_Type": "Section.Type.KeyValue"
+				},
+				{
+					"Header": {
+						"Caption": "to_PurchaseReqnItem",
+						"_Type": "SectionCommon.Type.Header"
+					},
+					"ObjectCell": {
+						"AccessoryType": "DisclosureIndicator",
+						"Description": "{PurchaseRequisitionItem}",
+						"AvatarStack": {
+							"Avatars": [
+								{
+									"Image": ""
+								}
+							],
+							"ImageIsCircular": false
+						},
+						"Icons": [],
+						"StatusImage": "",
+						"Title": "{RequisitionerName}",
+						"Footnote": "{PurchasingDocument}",
+						"PreserveIconStackSpacing": false,
+						"StatusText": "{PurchasingDocumentItem}",
+						"Subhead": "{PurchaseRequisition}",
+						"SubstatusText": "{PurReqnReleaseStatus}",
+						"OnPress": "/FL_APP/Actions/com_fnn_app/A_PurchaseRequisitionItem/NavToA_PurchaseRequisitionItem_Detail.action",
+						"_Type": "ObjectTable.Type.ObjectCell"
+					},
+					"EmptySection": {
+						"Caption": "No record found!"
+					},
+					"Target": {
+						"EntitySet": "{@odata.readLink}/to_PurchaseReqnItem",
+						"Service": "/FL_APP/Services/com_fnn_app.service"
+					},
+					"_Type": "Section.Type.ObjectTable"
+				}
+			],
+			"DataSubscriptions": [
+				"A_PurchaseRequisitionItem"
+			],
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "A_PurchaseRequisitionHeader_Detail"
+}

@@ -1,0 +1,15 @@
+{
+	"_Type": "Action.Type.ODataService.ChangeSet",
+	"ActionResult": {
+		"_Name": "PR_ChangeSet"
+	},
+	"OnFailure": "/FL_APP/Actions/PRFailureMessage.action",
+	"OnSuccess": "/FL_APP/Actions/CloseModalPage_Complete.action",
+	"Target": {
+		"Service": "/FL_APP/Services/com_fnn_app.service"
+	},
+	"Actions": [
+		"/FL_APP/Actions/PR_Header.action",
+		"/FL_APP/Actions/PR_Item.action"
+	]
+}

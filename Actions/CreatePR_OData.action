@@ -1,0 +1,15 @@
+{
+	"_Type": "Action.Type.ODataService.CreateEntity",
+	"ActionResult": {
+		"_Name": "CreatePR_OData"
+	},
+	"OnFailure": "/FL_APP/Actions/CreatePRFailure.action",
+	"OnSuccess": "/FL_APP/Actions/CloseModalPage_Complete.action",
+	"Target": {
+		"Service": "/FL_APP/Services/com_fnn_app.service",
+		"EntitySet": "A_PurchaseRequisitionHeader"
+	},
+	"Properties": {
+		"PurchaseRequisitionType": "NB"
+	}
+}

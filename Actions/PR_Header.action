@@ -1,0 +1,14 @@
+{
+    "_Type": "Action.Type.ODataService.CreateEntity",
+    "ActionResult": {
+        "_Name": "PR_Header"
+    },
+    "Target": {
+        "EntitySet": "A_PurchaseRequisitionHeader",
+        "Service": "/FL_APP/Services/com_fnn_app.service"
+    },
+    "Properties": {
+        "PurchaseRequisitionType": "NB",
+        "PurReqnDescription": "#Page:PR_Create/#Control:FDesc/#Value"
+    }
+}

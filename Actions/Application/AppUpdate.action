@@ -1,0 +1,8 @@
+{
+    "_Type": "Action.Type.ApplicationUpdate",
+    "ActionResult": {
+        "_Name": "AppUpdate"
+    },
+    "OnFailure": "/FL_APP/Rules/Application/AppUpdateFailure.js",
+    "OnSuccess": "/FL_APP/Rules/Application/AppUpdateSuccess.js"
+}

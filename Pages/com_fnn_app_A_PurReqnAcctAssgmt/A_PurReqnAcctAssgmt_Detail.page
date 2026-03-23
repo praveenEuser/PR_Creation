@@ -1,0 +1,324 @@
+{
+	"DesignTimeTarget": {
+		"Service": "/FL_APP/Services/com_fnn_app.service",
+		"EntitySet": "A_PurReqnAcctAssgmt",
+		"QueryOptions": ""
+	},
+	"ActionBar": {
+		"Items": [],
+		"Caption": "$(L,A_PurReqnAcctAssgmtType_Detail)",
+		"_Type": "Control.Type.ActionBar"
+	},
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"ObjectHeader": {
+						"Tags": [],
+						"DetailImage": "",
+						"HeadlineText": "{UnloadingPointName}",
+						"Subhead": "{PurchaseRequisition}",
+						"BodyText": "",
+						"Footnote": "{PurchaseReqnAcctAssgmtNumber}",
+						"Description": "{PurchaseRequisitionItem}",
+						"StatusText": "{CostCenter}",
+						"StatusImage": "",
+						"SubstatusImage": "",
+						"SubstatusText": "{MasterFixedAsset}"
+					},
+					"_Type": "Section.Type.ObjectHeader"
+				},
+				{
+					"KeyAndValues": [
+						{
+							"KeyName": "PurchaseRequisition",
+							"Value": "{PurchaseRequisition}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseRequisitionItem",
+							"Value": "{PurchaseRequisitionItem}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseReqnAcctAssgmtNumber",
+							"Value": "{PurchaseReqnAcctAssgmtNumber}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "CostCenter",
+							"Value": "{CostCenter}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "MasterFixedAsset",
+							"Value": "{MasterFixedAsset}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ProjectNetwork",
+							"Value": "{ProjectNetwork}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "BaseUnit",
+							"Value": "{BaseUnit}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "Quantity",
+							"Value": "{Quantity}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "MultipleAcctAssgmtDistrPercent",
+							"Value": "{MultipleAcctAssgmtDistrPercent}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnItemCurrency",
+							"Value": "{PurReqnItemCurrency}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurReqnNetAmount",
+							"Value": "{PurReqnNetAmount}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "IsDeleted",
+							"Value": "{IsDeleted}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "CostElement",
+							"Value": "{CostElement}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "GLAccount",
+							"Value": "{GLAccount}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "BusinessArea",
+							"Value": "{BusinessArea}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SDDocument",
+							"Value": "{SDDocument}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SalesOrder",
+							"Value": "{SalesOrder}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SalesDocumentItem",
+							"Value": "{SalesDocumentItem}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SalesOrderItem",
+							"Value": "{SalesOrderItem}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ScheduleLine",
+							"Value": "{ScheduleLine}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SalesOrderScheduleLine",
+							"Value": "{SalesOrderScheduleLine}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "FixedAsset",
+							"Value": "{FixedAsset}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ProcessOrder",
+							"Value": "{ProcessOrder}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "OrderID",
+							"Value": "{OrderID}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "UnloadingPointName",
+							"Value": "{UnloadingPointName}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ControllingArea",
+							"Value": "{ControllingArea}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "CostObject",
+							"Value": "{CostObject}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ProfitabilitySegment",
+							"Value": "{ProfitabilitySegment}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ProfitCenter",
+							"Value": "{ProfitCenter}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ProjectNetworkInternalID",
+							"Value": "{ProjectNetworkInternalID}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "CommitmentItem",
+							"Value": "{CommitmentItem}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "FundsCenter",
+							"Value": "{FundsCenter}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "Fund",
+							"Value": "{Fund}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "FunctionalArea",
+							"Value": "{FunctionalArea}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "CreationDate",
+							"Value": "{CreationDate}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "GoodsRecipientName",
+							"Value": "{GoodsRecipientName}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "RealEstateObject",
+							"Value": "{RealEstateObject}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "NetworkActivityInternalID",
+							"Value": "{NetworkActivityInternalID}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PartnerAccountNumber",
+							"Value": "{PartnerAccountNumber}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "JointVentureRecoveryCode",
+							"Value": "{JointVentureRecoveryCode}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "SettlementReferenceDate",
+							"Value": "{SettlementReferenceDate}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "OrderInternalID",
+							"Value": "{OrderInternalID}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "OrderIntBillOfOperationsItem",
+							"Value": "{OrderIntBillOfOperationsItem}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "EarmarkedFundsDocument",
+							"Value": "{EarmarkedFundsDocument}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "CostCtrActivityType",
+							"Value": "{CostCtrActivityType}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "BusinessProcess",
+							"Value": "{BusinessProcess}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "GrantID",
+							"Value": "{GrantID}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ValidityDate",
+							"Value": "{ValidityDate}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ChartOfAccounts",
+							"Value": "{ChartOfAccounts}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "WBSElement",
+							"Value": "{WBSElement}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "NetworkActivity",
+							"Value": "{NetworkActivity}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseRequisitionType",
+							"Value": "{PurchaseRequisitionType}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "Plant",
+							"Value": "{Plant}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchasingOrganization",
+							"Value": "{PurchasingOrganization}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchasingGroup",
+							"Value": "{PurchasingGroup}",
+							"_Type": "KeyValue.Type.Item"
+						}
+					],
+					"Layout": {
+						"NumberOfColumns": 2
+					},
+					"MaxItemCount": 1,
+					"_Name": "SectionKeyValue0",
+					"_Type": "Section.Type.KeyValue"
+				}
+			],
+			"DataSubscriptions": [],
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "A_PurReqnAcctAssgmt_Detail"
+}

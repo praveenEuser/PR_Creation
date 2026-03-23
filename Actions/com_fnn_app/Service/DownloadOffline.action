@@ -1,0 +1,18 @@
+{
+    "Service": "/FL_APP/Services/com_fnn_app.service",
+    "DefiningRequests": [{
+            "Name": "A_PurchaseRequisitionHeader",
+            "Query": "A_PurchaseRequisitionHeader"
+        },
+        {
+            "Name": "A_PurchaseRequisitionItem",
+            "Query": "A_PurchaseRequisitionItem"
+        }
+    ],
+    "_Type": "Action.Type.OfflineOData.Download",
+    "ActionResult": {
+        "_Name": "sync"
+    },
+    "OnFailure": "/FL_APP/Actions/com_fnn_app/Service/SyncFailureMessage.action",
+    "OnSuccess": "/FL_APP/Rules/com_fnn_app/ErrorArchive_CheckForSyncError.js"
+}

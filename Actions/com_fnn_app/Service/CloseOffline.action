@@ -1,0 +1,10 @@
+{
+    "_Type": "Action.Type.OfflineOData.Close",
+    "Service": "/FL_APP/Services/com_fnn_app.service",
+    "Force": true,
+    "ActionResult": {
+        "_Name": "close"
+    },
+    "OnSuccess": "/FL_APP/Actions/com_fnn_app/Service/CloseOfflineSuccessMessage.action",
+    "OnFailure": "/FL_APP/Actions/com_fnn_app/Service/CloseOfflineFailureMessage.action"
+}

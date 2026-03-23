@@ -1,0 +1,9 @@
+{
+    "Service": "/FL_APP/Services/com_fnn_app.service",
+    "_Type": "Action.Type.OfflineOData.Upload",
+    "ActionResult": {
+        "_Name": "sync"
+    },
+    "OnSuccess": "/FL_APP/Actions/com_fnn_app/Service/DownloadStartedMessage.action",
+    "OnFailure": "/FL_APP/Actions/com_fnn_app/Service/SyncFailureMessage.action"
+}

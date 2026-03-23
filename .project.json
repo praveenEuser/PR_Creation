@@ -1,0 +1,57 @@
+{
+	"Credential": "cf",
+	"Template": {
+		"Id": "@ext-mdkvsc-npm-dev/generator-mdk",
+		"Name": "List Detail",
+		"Version": "0.0.1"
+	},
+	"CF": {
+		"Target": "https://api.cf.us10-001.hana.ondemand.com",
+		"Organization": "4562d8d6-8cf5-4abb-9ab3-a313faa117f8",
+		"Space": "149a86e8-5fd0-42e7-9ba5-3a589335ec75",
+		"Deploy": {
+			"Destination": [
+				{
+					"CF": "com.fnn.app",
+					"MDK": "com.fnn.app",
+					"URL": ""
+				}
+			],
+			"Name": "ns.FL_APP",
+			"Version": "1.0.0",
+			"AppRouter": "standalone",
+			"WebClient": {
+				"Runtime": "production",
+				"URL": "https://mdk-webclient-runtime.cfapps.us10.hana.ondemand.com/runtime/"
+			},
+			"Auth": true
+		}
+	},
+	"MobileService": {
+		"Type": "standard",
+		"AdminAPI": "https://mobile-service-cockpit-api.cfapps.us10.hana.ondemand.com/cockpit/v1/org/4562d8d6-8cf5-4abb-9ab3-a313faa117f8/space/149a86e8-5fd0-42e7-9ba5-3a589335ec75",
+		"AppId": "com.fnn.app",
+		"Destination": [
+			"com.fnn.app"
+		]
+	},
+	"Onboarding": {
+		"Schema": "sapmobilesvcs",
+		"TimeZone": "UTC",
+		"URL": "sapmobilesvcs://?AppId=com.fnn.app&ClientId=0107aafb-a484-4c41-ad2a-4be54a350b8b&ServerUrl=https://0958f4a8trial-dev-com-fnn-app.cfapps.us10-001.hana.ondemand.com&SapCloudPlatformEndpoint=https://0958f4a8trial-dev-com-fnn-app.cfapps.us10-001.hana.ondemand.com&AuthorizationEndpointUrl=https://0958f4a8trial-dev-com-fnn-app.cfapps.us10-001.hana.ondemand.com/oauth2/api/v1/authorize&RedirectUrl=https://0958f4a8trial-dev-com-fnn-app.cfapps.us10-001.hana.ondemand.com&TokenUrl=https://0958f4a8trial-dev-com-fnn-app.cfapps.us10-001.hana.ondemand.com/oauth2/api/v1/token&multiUser=false"
+	},
+	"LCAP": {
+		"FullName": "",
+		"Service": [],
+		"sourceTemplate": {
+			"id": "html5moduletemplates.basicSAPUI5ApplicationProjectModule",
+			"version": "1.40.12"
+		}
+	},
+	"Build": {
+		"SourceMap": true,
+		"TSTarget": "es6",
+		"WMF": true,
+		"Platform": "iOS & Android"
+	}
+}

@@ -1,0 +1,2 @@
+Pass:
+Generated bundle file /home/user/projects/FL_APP/.build/FL_APP/.build/uploadBundle.zip

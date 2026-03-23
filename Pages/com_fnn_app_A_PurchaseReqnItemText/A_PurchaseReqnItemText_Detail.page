@@ -1,0 +1,89 @@
+{
+	"DesignTimeTarget": {
+		"Service": "/FL_APP/Services/com_fnn_app.service",
+		"EntitySet": "A_PurchaseReqnItemText",
+		"QueryOptions": ""
+	},
+	"ActionBar": {
+		"Items": [],
+		"Caption": "$(L,A_PurchaseReqnItemTextType_Detail)",
+		"_Type": "Control.Type.ActionBar"
+	},
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"ObjectHeader": {
+						"Tags": [],
+						"DetailImage": "",
+						"HeadlineText": "{PurchaseRequisition}",
+						"Subhead": "{PurchaseRequisitionItem}",
+						"BodyText": "",
+						"Footnote": "{TechnicalObjectType}",
+						"Description": "{DocumentText}",
+						"StatusText": "{Language}",
+						"StatusImage": "",
+						"SubstatusImage": "",
+						"SubstatusText": "{ArchObjectNumber}"
+					},
+					"_Type": "Section.Type.ObjectHeader"
+				},
+				{
+					"KeyAndValues": [
+						{
+							"KeyName": "PurchaseRequisition",
+							"Value": "{PurchaseRequisition}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "PurchaseRequisitionItem",
+							"Value": "{PurchaseRequisitionItem}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "DocumentText",
+							"Value": "{DocumentText}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "TechnicalObjectType",
+							"Value": "{TechnicalObjectType}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "Language",
+							"Value": "{Language}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "ArchObjectNumber",
+							"Value": "{ArchObjectNumber}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "NoteDescription",
+							"Value": "{NoteDescription}",
+							"_Type": "KeyValue.Type.Item"
+						},
+						{
+							"KeyName": "FixedIndicator",
+							"Value": "{FixedIndicator}",
+							"_Type": "KeyValue.Type.Item"
+						}
+					],
+					"Layout": {
+						"NumberOfColumns": 2
+					},
+					"MaxItemCount": 1,
+					"_Name": "SectionKeyValue0",
+					"_Type": "Section.Type.KeyValue"
+				}
+			],
+			"DataSubscriptions": [],
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "A_PurchaseReqnItemText_Detail"
+}

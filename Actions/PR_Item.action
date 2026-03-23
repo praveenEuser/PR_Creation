@@ -1,0 +1,24 @@
+{
+    "_Type": "Action.Type.ODataService.CreateEntity",
+    "Target": {
+        "EntitySet": "A_PurchaseRequisitionItem",
+        "Service": "/FL_APP/Services/com_fnn_app.service"
+    },
+    "Properties": {
+        "Material": "#Page:PR_Create/#Control:FMat/#Value",
+        "Plant": "#Page:PR_Create/#Control:FPlant/#Value",
+        "RequestedQuantity": "#Page:PR_Create/#Control:FQuan/#Value",
+        "BaseUnit": "#Page:PR_Create/#Control:FUnit/#Value",
+        "PurchaseRequisitionPrice": "10.00",
+        "PurReqnItemCurrency": "EUR"
+    },
+    "CreateLinks": [
+        {
+            "Property": "to_PurchaseReqn",
+            "Target": {
+                "EntitySet": "A_PurchaseRequisitionHeader",
+                "ReadLink": "/FL_APP/Rules/GetHeaderReadLink.js"
+            }
+        }
+    ]
+}

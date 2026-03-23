@@ -1,0 +1,7 @@
+{
+    "Message": "Download in progress...",
+    "CompletionMessage": "Download Successful",
+    "CompletionTimeout": 7,
+    "OnSuccess": "/FL_APP/Actions/com_fnn_app/Service/DownloadOffline.action",
+    "_Type": "Action.Type.ProgressBanner"
+}
